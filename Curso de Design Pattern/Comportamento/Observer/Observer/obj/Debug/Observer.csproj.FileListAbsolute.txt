@@ -1,0 +1,7 @@
+C:\Users\ariolive\Documents\Curso de Design Pattern\Observer\Observer\bin\Debug\Observer.exe.config
+C:\Users\ariolive\Documents\Curso de Design Pattern\Observer\Observer\bin\Debug\Observer.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Observer\Observer\bin\Debug\Observer.pdb
+C:\Users\ariolive\Documents\Curso de Design Pattern\Observer\Observer\obj\Debug\Observer.csprojAssemblyReference.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Observer\Observer\obj\Debug\Observer.csproj.CoreCompileInputs.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Observer\Observer\obj\Debug\Observer.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Observer\Observer\obj\Debug\Observer.pdb

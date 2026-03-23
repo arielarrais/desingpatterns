@@ -1,0 +1,7 @@
+C:\Users\ariolive\Documents\Curso de Design Pattern\Mediator\Mediator\bin\Debug\Mediator.exe.config
+C:\Users\ariolive\Documents\Curso de Design Pattern\Mediator\Mediator\bin\Debug\Mediator.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Mediator\Mediator\bin\Debug\Mediator.pdb
+C:\Users\ariolive\Documents\Curso de Design Pattern\Mediator\Mediator\obj\Debug\Mediator.csprojAssemblyReference.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Mediator\Mediator\obj\Debug\Mediator.csproj.CoreCompileInputs.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Mediator\Mediator\obj\Debug\Mediator.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Mediator\Mediator\obj\Debug\Mediator.pdb

@@ -1,0 +1,7 @@
+C:\Users\ariolive\Documents\Curso de Design Pattern\Visitor\Visitor\bin\Debug\Visitor.exe.config
+C:\Users\ariolive\Documents\Curso de Design Pattern\Visitor\Visitor\bin\Debug\Visitor.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Visitor\Visitor\bin\Debug\Visitor.pdb
+C:\Users\ariolive\Documents\Curso de Design Pattern\Visitor\Visitor\obj\Debug\Visitor.csprojAssemblyReference.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Visitor\Visitor\obj\Debug\Visitor.csproj.CoreCompileInputs.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Visitor\Visitor\obj\Debug\Visitor.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Visitor\Visitor\obj\Debug\Visitor.pdb

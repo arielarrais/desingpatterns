@@ -1,0 +1,7 @@
+C:\Users\ariolive\Documents\Curso de Design Pattern\AbstractFactory\AbstractFactory\AbstractFactory\bin\Debug\AbstractFactory.exe.config
+C:\Users\ariolive\Documents\Curso de Design Pattern\AbstractFactory\AbstractFactory\AbstractFactory\bin\Debug\AbstractFactory.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\AbstractFactory\AbstractFactory\AbstractFactory\bin\Debug\AbstractFactory.pdb
+C:\Users\ariolive\Documents\Curso de Design Pattern\AbstractFactory\AbstractFactory\AbstractFactory\obj\Debug\AbstractFactory.csprojAssemblyReference.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\AbstractFactory\AbstractFactory\AbstractFactory\obj\Debug\AbstractFactory.csproj.CoreCompileInputs.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\AbstractFactory\AbstractFactory\AbstractFactory\obj\Debug\AbstractFactory.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\AbstractFactory\AbstractFactory\AbstractFactory\obj\Debug\AbstractFactory.pdb

@@ -1,0 +1,7 @@
+C:\Users\ariolive\Documents\Curso de Design Pattern\Interpreter\Interpreter\bin\Debug\Interpreter.exe.config
+C:\Users\ariolive\Documents\Curso de Design Pattern\Interpreter\Interpreter\bin\Debug\Interpreter.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Interpreter\Interpreter\bin\Debug\Interpreter.pdb
+C:\Users\ariolive\Documents\Curso de Design Pattern\Interpreter\Interpreter\obj\Debug\Interpreter.csprojAssemblyReference.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Interpreter\Interpreter\obj\Debug\Interpreter.csproj.CoreCompileInputs.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Interpreter\Interpreter\obj\Debug\Interpreter.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Interpreter\Interpreter\obj\Debug\Interpreter.pdb

@@ -1,0 +1,7 @@
+C:\Users\ariolive\Documents\Curso de Design Pattern\State\State\bin\Debug\State.exe.config
+C:\Users\ariolive\Documents\Curso de Design Pattern\State\State\bin\Debug\State.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\State\State\bin\Debug\State.pdb
+C:\Users\ariolive\Documents\Curso de Design Pattern\State\State\obj\Debug\State.csprojAssemblyReference.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\State\State\obj\Debug\State.csproj.CoreCompileInputs.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\State\State\obj\Debug\State.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\State\State\obj\Debug\State.pdb

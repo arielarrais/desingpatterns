@@ -1,0 +1,7 @@
+C:\Users\ariolive\Documents\Curso de Design Pattern\Bridge\Bridge\bin\Debug\Bridge.exe.config
+C:\Users\ariolive\Documents\Curso de Design Pattern\Bridge\Bridge\bin\Debug\Bridge.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Bridge\Bridge\bin\Debug\Bridge.pdb
+C:\Users\ariolive\Documents\Curso de Design Pattern\Bridge\Bridge\obj\Debug\Bridge.csprojAssemblyReference.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Bridge\Bridge\obj\Debug\Bridge.csproj.CoreCompileInputs.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Bridge\Bridge\obj\Debug\Bridge.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Bridge\Bridge\obj\Debug\Bridge.pdb

@@ -1,0 +1,7 @@
+C:\Users\ariolive\Documents\Curso de Design Pattern\Flyweight\Flyweight\bin\Debug\Flyweight.exe.config
+C:\Users\ariolive\Documents\Curso de Design Pattern\Flyweight\Flyweight\bin\Debug\Flyweight.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Flyweight\Flyweight\bin\Debug\Flyweight.pdb
+C:\Users\ariolive\Documents\Curso de Design Pattern\Flyweight\Flyweight\obj\Debug\Flyweight.csprojAssemblyReference.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Flyweight\Flyweight\obj\Debug\Flyweight.csproj.CoreCompileInputs.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Flyweight\Flyweight\obj\Debug\Flyweight.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Flyweight\Flyweight\obj\Debug\Flyweight.pdb

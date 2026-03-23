@@ -1,0 +1,7 @@
+C:\Users\ariolive\Documents\Curso de Design Pattern\Command\Command\bin\Debug\Command.exe.config
+C:\Users\ariolive\Documents\Curso de Design Pattern\Command\Command\bin\Debug\Command.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Command\Command\bin\Debug\Command.pdb
+C:\Users\ariolive\Documents\Curso de Design Pattern\Command\Command\obj\Debug\Command.csprojAssemblyReference.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Command\Command\obj\Debug\Command.csproj.CoreCompileInputs.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\Command\Command\obj\Debug\Command.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\Command\Command\obj\Debug\Command.pdb

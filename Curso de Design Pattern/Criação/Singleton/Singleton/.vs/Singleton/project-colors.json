@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "d8b296d4-1db9-439f-81d7-703b2c48b5c4": {
+      "ProjectGuid": "d8b296d4-1db9-439f-81d7-703b2c48b5c4",
+      "DisplayName": "Singleton",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}

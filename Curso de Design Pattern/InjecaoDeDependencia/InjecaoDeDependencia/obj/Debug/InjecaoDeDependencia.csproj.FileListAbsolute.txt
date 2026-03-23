@@ -1,0 +1,7 @@
+C:\Users\ariolive\Documents\Curso de Design Pattern\InjecaoDeDependencia\InjecaoDeDependencia\bin\Debug\InjecaoDeDependencia.exe.config
+C:\Users\ariolive\Documents\Curso de Design Pattern\InjecaoDeDependencia\InjecaoDeDependencia\bin\Debug\InjecaoDeDependencia.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\InjecaoDeDependencia\InjecaoDeDependencia\bin\Debug\InjecaoDeDependencia.pdb
+C:\Users\ariolive\Documents\Curso de Design Pattern\InjecaoDeDependencia\InjecaoDeDependencia\obj\Debug\InjecaoDeDependencia.csprojAssemblyReference.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\InjecaoDeDependencia\InjecaoDeDependencia\obj\Debug\InjecaoDeDependencia.csproj.CoreCompileInputs.cache
+C:\Users\ariolive\Documents\Curso de Design Pattern\InjecaoDeDependencia\InjecaoDeDependencia\obj\Debug\InjecaoDeDependencia.exe
+C:\Users\ariolive\Documents\Curso de Design Pattern\InjecaoDeDependencia\InjecaoDeDependencia\obj\Debug\InjecaoDeDependencia.pdb
